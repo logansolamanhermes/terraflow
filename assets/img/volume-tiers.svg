@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
+<rect width="1600" height="700" fill="#FAF9F6"/>
+<path d="M0 76 Q 100 64 200 76 T 400 76 T 600 76 T 800 76 T 1000 76 T 1200 76 T 1400 76 T 1600 76" fill="none" stroke="#D97706" stroke-width="2"/><path d="M0 92 Q 100 80 200 92 T 400 92 T 600 92 T 800 92 T 1000 92 T 1200 92 T 1400 92 T 1600 92" fill="none" stroke="#6B4A33" stroke-width="1" opacity="0.6"/><path d="M0 682 Q 100 670 200 682 T 400 682 T 600 682 T 800 682 T 1000 682 T 1200 682 T 1400 682 T 1600 682" fill="none" stroke="#D97706" stroke-width="1.5" opacity="0.7"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#D97706" text-anchor="start" font-weight="700">FIG 05.1 — COLOR &amp; BRAND VOLUME · THREE TIERS</text>
+<text x="64" y="140" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="20" letter-spacing="1.5" fill="#451A03" text-anchor="start" font-weight="700">LOW</text>
+<text x="64" y="168" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="1.5" fill="#6B4A33" text-anchor="start" font-weight="400">90% PHOTOGRAPHY / 10% MUD BROWN</text>
+<text x="1536" y="140" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="1.5" fill="#6B4A33" text-anchor="end" font-weight="400">LOOKBOOK</text>
+<rect x="64" y="184" width="1325" height="72" fill="#8F8B80"/>
+<text x="76" y="230" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="16" letter-spacing="1.5" fill="#451A03" text-anchor="start" font-weight="700">90%</text>
+<rect x="1389" y="184" width="147" height="72" fill="#451A03"/>
+<text x="1400.8" y="230" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="16" letter-spacing="1.5" fill="#FAF9F6" text-anchor="start" font-weight="700">10%</text>
+<text x="64" y="320" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="20" letter-spacing="1.5" fill="#451A03" text-anchor="start" font-weight="700">MEDIUM</text>
+<text x="64" y="348" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="1.5" fill="#6B4A33" text-anchor="start" font-weight="400">60% OFF-WHITE / 30% MUD BROWN / 10% OCHRE</text>
+<text x="1536" y="320" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="1.5" fill="#6B4A33" text-anchor="end" font-weight="400">COMMERCE</text>
+<rect x="64" y="364" width="883" height="72" fill="#FAF9F6" stroke="#451A03" stroke-width="1"/>
+<text x="76" y="410" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="16" letter-spacing="1.5" fill="#451A03" text-anchor="start" font-weight="700">60%</text>
+<rect x="947" y="364" width="442" height="72" fill="#451A03"/>
+<text x="959.2" y="410" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="16" letter-spacing="1.5" fill="#FAF9F6" text-anchor="start" font-weight="700">30%</text>
+<rect x="1389" y="364" width="147" height="72" fill="#D97706"/>
+<text x="1400.8000000000002" y="410" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="16" letter-spacing="1.5" fill="#FAF9F6" text-anchor="start" font-weight="700">10%</text>
+<text x="64" y="500" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="20" letter-spacing="1.5" fill="#451A03" text-anchor="start" font-weight="700">HIGH</text>
+<text x="64" y="528" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="1.5" fill="#6B4A33" text-anchor="start" font-weight="400">80% OCHRE / 20% MUD BROWN</text>
+<text x="1536" y="500" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="1.5" fill="#6B4A33" text-anchor="end" font-weight="400">ALERT</text>
+<rect x="64" y="544" width="1178" height="72" fill="#D97706"/>
+<text x="76" y="590" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="16" letter-spacing="1.5" fill="#FAF9F6" text-anchor="start" font-weight="700">80%</text>
+<rect x="1242" y="544" width="294" height="72" fill="#451A03"/>
+<text x="1253.6" y="590" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="16" letter-spacing="1.5" fill="#FAF9F6" text-anchor="start" font-weight="700">20%</text>
+<text x="64" y="672" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#6B4A33" text-anchor="start" font-weight="400">VOLUME ESCALATES, IT DOES NOT BLEND — A HIGH-VOLUME ALERT BECOMES AN ACCENT PAGE</text>
+<text x="64" y="684" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" letter-spacing="1.5" fill="#6B4A33">TERRAFLOW® — CUSHION. · ONE RULE PER DIAGRAM</text>
+</svg>

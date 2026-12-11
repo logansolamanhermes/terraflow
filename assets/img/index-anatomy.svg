@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img">
+<rect width="1600" height="520" fill="#FAF9F6"/>
+<path d="M0 76 Q 100 64 200 76 T 400 76 T 600 76 T 800 76 T 1000 76 T 1200 76 T 1400 76 T 1600 76" fill="none" stroke="#D97706" stroke-width="2"/><path d="M0 92 Q 100 80 200 92 T 400 92 T 600 92 T 800 92 T 1000 92 T 1200 92 T 1400 92 T 1600 92" fill="none" stroke="#6B4A33" stroke-width="1" opacity="0.6"/><path d="M0 502 Q 100 490 200 502 T 400 502 T 600 502 T 800 502 T 1000 502 T 1200 502 T 1400 502 T 1600 502" fill="none" stroke="#D97706" stroke-width="1.5" opacity="0.7"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#D97706" text-anchor="start" font-weight="700">FIG 03.1 — BROADCAST INDEX BAR · ANATOMY</text>
+<text x="64" y="150" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#6B4A33" text-anchor="start" font-weight="700">SECTION</text>
+<rect x="244" y="134" width="980" height="26" fill="#FAF9F6" stroke="#451A03" stroke-width="1.5"/>
+<rect x="244" y="134" width="260" height="26" fill="#D97706"/>
+<line x1="244" y1="126" x2="244" y2="168" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="342" y1="126" x2="342" y2="168" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="440" y1="126" x2="440" y2="168" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="538" y1="126" x2="538" y2="168" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="636" y1="126" x2="636" y2="168" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="734" y1="126" x2="734" y2="168" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="832" y1="126" x2="832" y2="168" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="930" y1="126" x2="930" y2="168" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="1028" y1="126" x2="1028" y2="168" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="1126" y1="126" x2="1126" y2="168" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<text x="1264" y="154" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#451A03" text-anchor="start" font-weight="700">00–12</text>
+<text x="64" y="260" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#6B4A33" text-anchor="start" font-weight="700">PACE</text>
+<rect x="244" y="244" width="980" height="26" fill="#FAF9F6" stroke="#451A03" stroke-width="1.5"/>
+<rect x="244" y="244" width="480" height="26" fill="#D97706"/>
+<line x1="244" y1="236" x2="244" y2="278" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="342" y1="236" x2="342" y2="278" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="440" y1="236" x2="440" y2="278" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="538" y1="236" x2="538" y2="278" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="636" y1="236" x2="636" y2="278" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="734" y1="236" x2="734" y2="278" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="832" y1="236" x2="832" y2="278" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="930" y1="236" x2="930" y2="278" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="1028" y1="236" x2="1028" y2="278" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="1126" y1="236" x2="1126" y2="278" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<text x="1264" y="264" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#451A03" text-anchor="start" font-weight="700">4:32 /KM</text>
+<text x="64" y="370" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#6B4A33" text-anchor="start" font-weight="700">SIGNAL</text>
+<rect x="244" y="354" width="980" height="26" fill="#FAF9F6" stroke="#451A03" stroke-width="1.5"/>
+<rect x="244" y="354" width="700" height="26" fill="#D97706"/>
+<line x1="244" y1="346" x2="244" y2="388" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="342" y1="346" x2="342" y2="388" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="440" y1="346" x2="440" y2="388" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="538" y1="346" x2="538" y2="388" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="636" y1="346" x2="636" y2="388" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="734" y1="346" x2="734" y2="388" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="832" y1="346" x2="832" y2="388" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="930" y1="346" x2="930" y2="388" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="1028" y1="346" x2="1028" y2="388" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<line x1="1126" y1="346" x2="1126" y2="388" stroke="#451A03" stroke-width="1" opacity="0.5"/>
+<text x="1264" y="374" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#451A03" text-anchor="start" font-weight="700">LIVE</text>
+<text x="64" y="480" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#D97706" text-anchor="start" font-weight="700">RULE — ONE BAR, ONE MEASURE. TICKS EVERY 10 UNITS; THE ACCENT FILLS THE VALUE.</text>
+<text x="64" y="504" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" letter-spacing="1.5" fill="#6B4A33">TERRAFLOW® — CUSHION. · ONE RULE PER DIAGRAM</text>
+</svg>

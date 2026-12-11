@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
+<rect width="1600" height="700" fill="#FAF9F6"/>
+<path d="M0 76 Q 100 64 200 76 T 400 76 T 600 76 T 800 76 T 1000 76 T 1200 76 T 1400 76 T 1600 76" fill="none" stroke="#D97706" stroke-width="2"/><path d="M0 92 Q 100 80 200 92 T 400 92 T 600 92 T 800 92 T 1000 92 T 1200 92 T 1400 92 T 1600 92" fill="none" stroke="#6B4A33" stroke-width="1" opacity="0.6"/><path d="M0 682 Q 100 670 200 682 T 400 682 T 600 682 T 800 682 T 1000 682 T 1200 682 T 1400 682 T 1600 682" fill="none" stroke="#D97706" stroke-width="1.5" opacity="0.7"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#D97706" text-anchor="start" font-weight="700">FIG 09.1 — CO-BRAND LOCKUP</text>
+<circle cx="480" cy="360" r="88" fill="none" stroke="#451A03" stroke-width="5"/><path d="M 414 360 Q 448 311 480 360 T 546 360" fill="none" stroke="#D97706" stroke-width="4"/><path d="M 414 386 Q 448 336 480 386 T 546 386" fill="none" stroke="#451A03" stroke-width="3"/>
+<text x="640" y="380" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="56" letter-spacing="1.5" fill="#451A03" text-anchor="start" font-weight="700">TERRAFLOW®</text>
+<line x1="800" y1="200" x2="800" y2="520" stroke="#D97706" stroke-width="3"/>
+<text x="800" y="180" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#D97706" text-anchor="middle" font-weight="700">EQUAL WEIGHT</text>
+<circle cx="1120" cy="360" r="88" fill="none" stroke="#451A03" stroke-width="5"/><path d="M 1054 360 Q 1088 311 1120 360 T 1186 360" fill="none" stroke="#D97706" stroke-width="4"/><path d="M 1054 386 Q 1088 336 1120 386 T 1186 386" fill="none" stroke="#451A03" stroke-width="3"/>
+<text x="1120" y="500" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="16" letter-spacing="1.5" fill="#6B4A33" text-anchor="middle" font-weight="700">PARTNER MARK</text>
+<rect x="280" y="180" width="1040" height="380" fill="none" stroke="#D97706" stroke-width="1.5" stroke-dasharray="6 4"/><text x="288" y="200" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" letter-spacing="1.5" fill="#D97706" text-anchor="start" font-weight="700">CLEAR SPACE = 0.5X</text>
+<text x="64" y="620" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#D97706" text-anchor="start" font-weight="700">RULE — CO-BRANDS SHARE THE LINE. NEITHER MARK MAY BE LARGER, HIGHER, OR LOUDER.</text>
+<text x="64" y="684" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" letter-spacing="1.5" fill="#6B4A33">TERRAFLOW® — CUSHION. · ONE RULE PER DIAGRAM</text>
+</svg>

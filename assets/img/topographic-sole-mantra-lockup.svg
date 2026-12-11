@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img">
+<rect width="1600" height="420" fill="#FAF9F6"/>
+<path d="M0 76 Q 100 64 200 76 T 400 76 T 600 76 T 800 76 T 1000 76 T 1200 76 T 1400 76 T 1600 76" fill="none" stroke="#D97706" stroke-width="2"/><path d="M0 92 Q 100 80 200 92 T 400 92 T 600 92 T 800 92 T 1000 92 T 1200 92 T 1400 92 T 1600 92" fill="none" stroke="#6B4A33" stroke-width="1" opacity="0.6"/><path d="M0 402 Q 100 390 200 402 T 400 402 T 600 402 T 800 402 T 1000 402 T 1200 402 T 1400 402 T 1600 402" fill="none" stroke="#D97706" stroke-width="1.5" opacity="0.7"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#D97706" text-anchor="start" font-weight="700">FIG 02.2 — MANTRA LOCKUP</text>
+<circle cx="330" cy="250" r="64" fill="none" stroke="#451A03" stroke-width="5"/><path d="M 282 250 Q 306 214 330 250 T 378 250" fill="none" stroke="#D97706" stroke-width="4"/><path d="M 282 269 Q 306 233 330 269 T 378 269" fill="none" stroke="#451A03" stroke-width="3"/>
+<text x="520" y="250" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="64" letter-spacing="1.5" fill="#451A03" text-anchor="start" font-weight="700">TERRAFLOW®</text>
+<text x="520" y="310" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="30" letter-spacing="1.5" fill="#D97706" text-anchor="start" font-weight="700">| CUSHION.</text>
+<line x1="64" y1="360" x2="1536" y2="360" stroke="#451A03" stroke-width="2"/>
+<line x1="64" y1="352" x2="64" y2="368" stroke="#D97706" stroke-width="3"/>
+<line x1="480" y1="352" x2="480" y2="368" stroke="#D97706" stroke-width="3"/>
+<line x1="896" y1="352" x2="896" y2="368" stroke="#D97706" stroke-width="3"/>
+<line x1="1312" y1="352" x2="1312" y2="368" stroke="#D97706" stroke-width="3"/>
+<text x="64" y="398" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#D97706" text-anchor="start" font-weight="700">RULE — MANTRA ALWAYS SET IN THE ACCENT, AFTER A SINGLE RULE.</text>
+<text x="64" y="404" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" letter-spacing="1.5" fill="#6B4A33">TERRAFLOW® — CUSHION. · ONE RULE PER DIAGRAM</text>
+</svg>

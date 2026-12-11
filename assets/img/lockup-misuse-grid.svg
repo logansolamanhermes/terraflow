@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<rect width="1600" height="900" fill="#FAF9F6"/>
+<path d="M0 76 Q 100 64 200 76 T 400 76 T 600 76 T 800 76 T 1000 76 T 1200 76 T 1400 76 T 1600 76" fill="none" stroke="#D97706" stroke-width="2"/><path d="M0 92 Q 100 80 200 92 T 400 92 T 600 92 T 800 92 T 1000 92 T 1200 92 T 1400 92 T 1600 92" fill="none" stroke="#6B4A33" stroke-width="1" opacity="0.6"/><path d="M0 882 Q 100 870 200 882 T 400 882 T 600 882 T 800 882 T 1000 882 T 1200 882 T 1400 882 T 1600 882" fill="none" stroke="#D97706" stroke-width="1.5" opacity="0.7"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#D97706" text-anchor="start" font-weight="700">FIG 02.3 — LOCKUP MISUSE · SIX VIOLATIONS</text>
+<rect x="64" y="130" width="440" height="300" fill="#FAF9F6" stroke="#451A03" stroke-width="1.5"/>
+<g transform="translate(284 260) scale(1.6,0.75) translate(-284 -260)"><circle cx="284" cy="260" r="44" fill="none" stroke="#451A03" stroke-width="5"/><path d="M 251 260 Q 268 236 284 260 T 317 260" fill="none" stroke="#D97706" stroke-width="4"/><path d="M 251 273 Q 268 248 284 273 T 317 273" fill="none" stroke="#451A03" stroke-width="3"/></g>
+<line x1="78" y1="144" x2="118" y2="184" stroke="#B3402E" stroke-width="6"/>
+<line x1="118" y1="144" x2="78" y2="184" stroke="#B3402E" stroke-width="6"/>
+<text x="84" y="408" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="1.5" fill="#B3402E" text-anchor="start" font-weight="700">DO NOT — STRETCHED</text>
+<rect x="544" y="130" width="440" height="300" fill="#FAF9F6" stroke="#451A03" stroke-width="1.5"/>
+<g opacity="1"><circle cx="764" cy="260" r="44" fill="none" stroke="#7C3AED" stroke-width="5"/><path d="M 731 260 Q 748 236 764 260 T 797 260" fill="none" stroke="#7C3AED" stroke-width="4"/><path d="M 731 273 Q 748 248 764 273 T 797 273" fill="none" stroke="#7C3AED" stroke-width="3"/></g>
+<line x1="558" y1="144" x2="598" y2="184" stroke="#B3402E" stroke-width="6"/>
+<line x1="598" y1="144" x2="558" y2="184" stroke="#B3402E" stroke-width="6"/>
+<text x="564" y="408" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="1.5" fill="#B3402E" text-anchor="start" font-weight="700">DO NOT — RECOLOURED</text>
+<rect x="1024" y="130" width="440" height="300" fill="#FAF9F6" stroke="#451A03" stroke-width="1.5"/>
+<g transform="rotate(18 1244 260)"><circle cx="1244" cy="260" r="44" fill="none" stroke="#451A03" stroke-width="5"/><path d="M 1211 260 Q 1228 236 1244 260 T 1277 260" fill="none" stroke="#D97706" stroke-width="4"/><path d="M 1211 273 Q 1228 248 1244 273 T 1277 273" fill="none" stroke="#451A03" stroke-width="3"/></g>
+<line x1="1038" y1="144" x2="1078" y2="184" stroke="#B3402E" stroke-width="6"/>
+<line x1="1078" y1="144" x2="1038" y2="184" stroke="#B3402E" stroke-width="6"/>
+<text x="1044" y="408" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="1.5" fill="#B3402E" text-anchor="start" font-weight="700">DO NOT — ROTATED 18°</text>
+<rect x="64" y="470" width="440" height="300" fill="#FAF9F6" stroke="#451A03" stroke-width="1.5"/>
+<g><clipPath id="cr3"><rect x="64" y="470" width="220" height="300"/></clipPath><g clip-path="url(#cr3)"><circle cx="284" cy="600" r="44" fill="none" stroke="#451A03" stroke-width="5"/><path d="M 251 600 Q 268 576 284 600 T 317 600" fill="none" stroke="#D97706" stroke-width="4"/><path d="M 251 613 Q 268 588 284 613 T 317 613" fill="none" stroke="#451A03" stroke-width="3"/></g></g>
+<line x1="78" y1="484" x2="118" y2="524" stroke="#B3402E" stroke-width="6"/>
+<line x1="118" y1="484" x2="78" y2="524" stroke="#B3402E" stroke-width="6"/>
+<text x="84" y="748" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="1.5" fill="#B3402E" text-anchor="start" font-weight="700">DO NOT — CROPPED</text>
+<rect x="544" y="470" width="440" height="300" fill="#FAF9F6" stroke="#451A03" stroke-width="1.5"/>
+<g opacity="0.35"><circle cx="764" cy="600" r="44" fill="none" stroke="#451A03" stroke-width="5"/><path d="M 731 600 Q 748 576 764 600 T 797 600" fill="none" stroke="#D97706" stroke-width="4"/><path d="M 731 613 Q 748 588 764 613 T 797 613" fill="none" stroke="#451A03" stroke-width="3"/></g>
+<line x1="558" y1="484" x2="598" y2="524" stroke="#B3402E" stroke-width="6"/>
+<line x1="598" y1="484" x2="558" y2="524" stroke="#B3402E" stroke-width="6"/>
+<text x="564" y="748" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="1.5" fill="#B3402E" text-anchor="start" font-weight="700">DO NOT — LOW CONTRAST</text>
+<rect x="1024" y="470" width="440" height="300" fill="#FAF9F6" stroke="#451A03" stroke-width="1.5"/>
+<g style="filter:drop-shadow(8px 8px 4px rgba(0,0,0,0.5))"><circle cx="1244" cy="600" r="44" fill="none" stroke="#451A03" stroke-width="5"/><path d="M 1211 600 Q 1228 576 1244 600 T 1277 600" fill="none" stroke="#D97706" stroke-width="4"/><path d="M 1211 613 Q 1228 588 1244 613 T 1277 613" fill="none" stroke="#451A03" stroke-width="3"/></g>
+<line x1="1038" y1="484" x2="1078" y2="524" stroke="#B3402E" stroke-width="6"/>
+<line x1="1078" y1="484" x2="1038" y2="524" stroke="#B3402E" stroke-width="6"/>
+<text x="1044" y="748" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="1.5" fill="#B3402E" text-anchor="start" font-weight="700">DO NOT — SHADOW ADDED</text>
+<text x="64" y="860" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#D97706" text-anchor="start" font-weight="700">RULE — EVERY VIOLATION GETS THE SAME RED X. NO EXCEPTIONS, NO SOFTENING.</text>
+<text x="64" y="884" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" letter-spacing="1.5" fill="#6B4A33">TERRAFLOW® — CUSHION. · ONE RULE PER DIAGRAM</text>
+</svg>

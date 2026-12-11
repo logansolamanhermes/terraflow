@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img">
+<rect width="1600" height="500" fill="#FAF9F6"/>
+<path d="M0 76 Q 100 64 200 76 T 400 76 T 600 76 T 800 76 T 1000 76 T 1200 76 T 1400 76 T 1600 76" fill="none" stroke="#D97706" stroke-width="2"/><path d="M0 92 Q 100 80 200 92 T 400 92 T 600 92 T 800 92 T 1000 92 T 1200 92 T 1400 92 T 1600 92" fill="none" stroke="#6B4A33" stroke-width="1" opacity="0.6"/><path d="M0 482 Q 100 470 200 482 T 400 482 T 600 482 T 800 482 T 1000 482 T 1200 482 T 1400 482 T 1600 482" fill="none" stroke="#D97706" stroke-width="1.5" opacity="0.7"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#D97706" text-anchor="start" font-weight="700">FIG 02.1 — PRIMARY HORIZONTAL LOCKUP</text>
+<circle cx="420" cy="300" r="104" fill="none" stroke="#451A03" stroke-width="5"/><path d="M 342 300 Q 382 242 420 300 T 498 300" fill="none" stroke="#D97706" stroke-width="4"/><path d="M 342 330 Q 382 272 420 330 T 498 330" fill="none" stroke="#451A03" stroke-width="3"/>
+<rect x="220" y="160" width="400" height="280" fill="none" stroke="#D97706" stroke-width="1.5" stroke-dasharray="6 4"/><text x="228" y="180" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" letter-spacing="1.5" fill="#D97706" text-anchor="start" font-weight="700">CLEAR SPACE = 0.5X</text>
+<text x="700" y="290" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="92" letter-spacing="1.5" fill="#451A03" text-anchor="start" font-weight="700">TERRAFLOW®</text>
+<text x="700" y="350" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="16" letter-spacing="1.5" fill="#6B4A33" text-anchor="start" font-weight="400">TOPOGRAPHIC SOLE · PRIMARY MARK</text>
+<text x="700" y="420" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#6B4A33" text-anchor="start" font-weight="400">MINIMUM SIZE 24 MM · NEVER BELOW 18 MM</text>
+<text x="64" y="470" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#D97706" text-anchor="start" font-weight="700">RULE — THE PORTAL LEADS; THE WORDMARK FOLLOWS. NEVER REORDER THEM.</text>
+<text x="64" y="484" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" letter-spacing="1.5" fill="#6B4A33">TERRAFLOW® — CUSHION. · ONE RULE PER DIAGRAM</text>
+</svg>

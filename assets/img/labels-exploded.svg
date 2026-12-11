@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img">
+<rect width="1600" height="1100" fill="#FAF9F6"/>
+<path d="M0 76 Q 100 64 200 76 T 400 76 T 600 76 T 800 76 T 1000 76 T 1200 76 T 1400 76 T 1600 76" fill="none" stroke="#D97706" stroke-width="2"/><path d="M0 92 Q 100 80 200 92 T 400 92 T 600 92 T 800 92 T 1000 92 T 1200 92 T 1400 92 T 1600 92" fill="none" stroke="#6B4A33" stroke-width="1" opacity="0.6"/><path d="M0 1082 Q 100 1070 200 1082 T 400 1082 T 600 1082 T 800 1082 T 1000 1082 T 1200 1082 T 1400 1082 T 1600 1082" fill="none" stroke="#D97706" stroke-width="1.5" opacity="0.7"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#D97706" text-anchor="start" font-weight="700">FIG 08.1 — APPAREL &amp; LABELING · EXPLODED VIEW</text>
+<rect x="560" y="220" width="480" height="620" fill="#FAF9F6" stroke="#451A03" stroke-width="2"/>
+<text x="800" y="540" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="40" letter-spacing="1.5" fill="#451A03" text-anchor="middle" font-weight="700">TERRAFLOW</text>
+<text x="800" y="580" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="20" letter-spacing="1.5" fill="#D97706" text-anchor="middle" font-weight="700">CUSHION.</text>
+<rect x="1180" y="276" width="330" height="52" fill="#FAF9F6" stroke="#451A03" stroke-width="1.5"/>
+<text x="1192" y="308" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12.5" letter-spacing="1.5" fill="#451A03" text-anchor="start" font-weight="700">WOVEN TONGUE LABEL — HEAT-SET, 40 MM</text>
+<line x1="1180" y1="302" x2="1040" y2="340" stroke="#D97706" stroke-width="1.5"/>
+<circle cx="1040" cy="340" r="5" fill="#D97706"/>
+<rect x="1180" y="406" width="330" height="52" fill="#FAF9F6" stroke="#451A03" stroke-width="1.5"/>
+<text x="1192" y="438" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12.5" letter-spacing="1.5" fill="#451A03" text-anchor="start" font-weight="700">NECK RIBBON — MANTRA REPEAT</text>
+<line x1="1180" y1="432" x2="1040" y2="470" stroke="#D97706" stroke-width="1.5"/>
+<circle cx="1040" cy="470" r="5" fill="#D97706"/>
+<rect x="1180" y="536" width="330" height="52" fill="#FAF9F6" stroke="#451A03" stroke-width="1.5"/>
+<text x="1192" y="568" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12.5" letter-spacing="1.5" fill="#451A03" text-anchor="start" font-weight="700">CARE + SIZE — MONO 8 PT</text>
+<line x1="1180" y1="562" x2="1040" y2="600" stroke="#D97706" stroke-width="1.5"/>
+<circle cx="1040" cy="600" r="5" fill="#D97706"/>
+<rect x="1180" y="666" width="330" height="52" fill="#FAF9F6" stroke="#451A03" stroke-width="1.5"/>
+<text x="1192" y="698" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12.5" letter-spacing="1.5" fill="#451A03" text-anchor="start" font-weight="700">HEM BADGE — WOVEN, EDGE-STITCHED</text>
+<line x1="1180" y1="692" x2="1040" y2="730" stroke="#D97706" stroke-width="1.5"/>
+<circle cx="1040" cy="730" r="5" fill="#D97706"/>
+<text x="64" y="900" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#D97706" text-anchor="start" font-weight="700">RULE — EVERY LABEL CARRIES ONE JOB. IF IT NEEDS TWO, IT IS TWO LABELS.</text>
+<text x="64" y="940" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#6B4A33" text-anchor="start" font-weight="400">PLACEMENT TOLERANCE ±2 MM · STITCH COLOUR MATCHES THE GARMENT, NEVER THE ACCENT.</text>
+<text x="64" y="1084" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" letter-spacing="1.5" fill="#6B4A33">TERRAFLOW® — CUSHION. · ONE RULE PER DIAGRAM</text>
+</svg>

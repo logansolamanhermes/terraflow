@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<rect width="1600" height="900" fill="#FAF9F6"/>
+<path d="M0 76 Q 100 64 200 76 T 400 76 T 600 76 T 800 76 T 1000 76 T 1200 76 T 1400 76 T 1600 76" fill="none" stroke="#D97706" stroke-width="2"/><path d="M0 92 Q 100 80 200 92 T 400 92 T 600 92 T 800 92 T 1000 92 T 1200 92 T 1400 92 T 1600 92" fill="none" stroke="#6B4A33" stroke-width="1" opacity="0.6"/><path d="M0 882 Q 100 870 200 882 T 400 882 T 600 882 T 800 882 T 1000 882 T 1200 882 T 1400 882 T 1600 882" fill="none" stroke="#D97706" stroke-width="1.5" opacity="0.7"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#D97706" text-anchor="start" font-weight="700">FIG 03.2 — TOPOGRAPHIC SOLE GRID · SPECIMEN</text>
+<line x1="64" y1="130" x2="64" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="128" y1="130" x2="128" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="192" y1="130" x2="192" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="256" y1="130" x2="256" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="320" y1="130" x2="320" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="384" y1="130" x2="384" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="448" y1="130" x2="448" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="512" y1="130" x2="512" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="576" y1="130" x2="576" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="640" y1="130" x2="640" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="704" y1="130" x2="704" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="768" y1="130" x2="768" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="832" y1="130" x2="832" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="896" y1="130" x2="896" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="960" y1="130" x2="960" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="1024" y1="130" x2="1024" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="1088" y1="130" x2="1088" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="1152" y1="130" x2="1152" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="1216" y1="130" x2="1216" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="1280" y1="130" x2="1280" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="1344" y1="130" x2="1344" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="1408" y1="130" x2="1408" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="1472" y1="130" x2="1472" y2="800" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="64" y1="130" x2="1536" y2="130" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="64" y1="194" x2="1536" y2="194" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="64" y1="258" x2="1536" y2="258" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="64" y1="322" x2="1536" y2="322" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="64" y1="386" x2="1536" y2="386" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="64" y1="450" x2="1536" y2="450" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="64" y1="514" x2="1536" y2="514" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="64" y1="578" x2="1536" y2="578" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="64" y1="642" x2="1536" y2="642" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="64" y1="706" x2="1536" y2="706" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<line x1="64" y1="770" x2="1536" y2="770" stroke="#451A03" stroke-width="0.5" opacity="0.25"/>
+<circle cx="800" cy="460" r="120" fill="none" stroke="#451A03" stroke-width="5"/><path d="M 710 460 Q 756 393 800 460 T 890 460" fill="none" stroke="#D97706" stroke-width="4"/><path d="M 710 494 Q 756 428 800 494 T 890 494" fill="none" stroke="#451A03" stroke-width="3"/>
+<rect x="560" y="220" width="480" height="480" fill="none" stroke="#D97706" stroke-width="1.5" stroke-dasharray="6 4"/><text x="568" y="240" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" letter-spacing="1.5" fill="#D97706" text-anchor="start" font-weight="700">CLEAR SPACE = 0.5X</text>
+<text x="64" y="160" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="1.5" fill="#D97706" text-anchor="start" font-weight="700">X-HEIGHT = 1 UNIT</text>
+<text x="64" y="190" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="1.5" fill="#6B4A33" text-anchor="start" font-weight="400">LANE WIDTH = 8 UNITS · CLEAR SPACE = 0.5X</text>
+<text x="1080" y="300" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#D97706" text-anchor="start" font-weight="700">PORTAL CENTRED</text>
+<line x1="1060" y1="310" x2="920" y2="380" stroke="#D97706" stroke-width="1.5"/>
+<text x="64" y="860" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#D97706" text-anchor="start" font-weight="700">RULE — EVERYTHING LOCKS TO THE 64-PX GRID. NOTHING FLOATS FREE.</text>
+<text x="64" y="884" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" letter-spacing="1.5" fill="#6B4A33">TERRAFLOW® — CUSHION. · ONE RULE PER DIAGRAM</text>
+</svg>
